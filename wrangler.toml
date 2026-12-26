@@ -4,4 +4,4 @@ compatibility_date = "2026-12-26"
 
 [vars]
 APP_URL = "https://jjbaji.github.io"
-OAUTH_CALLBACK_URL = "https://auth.jjbaji.workers.dev/auth/callback"
+OAUTH_CALLBACK_URL = "https://neobanner-auth.e311010b6d8b0745c180f2265a7f7dc2.workers.dev/auth/callback"

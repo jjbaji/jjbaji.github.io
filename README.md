@@ -32,7 +32,7 @@ wrangler secret put SESSION_SECRET
 wrangler deploy
 ```
 
-4. مقدار `APP_URL` و `OAUTH_CALLBACK_URL` را در `wrangler.toml` اصلاح کنید و دامنه Worker را به مسیر `/auth` متصل کنید.
-5. در `app.js` مقدار `AUTH_BASE` را برابر دامنه Worker قرار دهید. حالت پیش‌فرض برای نسخه نمایشی، ورود را به GitHub هدایت می‌کند.
+4. مقدارهای `GITHUB_CLIENT_ID`، `GITHUB_CLIENT_SECRET` و `SESSION_SECRET` را در Secretهای Worker با همین نام ثبت کنید.
+5. Worker آماده پروژه روی `https://neobanner-auth.e311010b6d8b0745c180f2265a7f7dc2.workers.dev` قرار گرفته و callback آن `/auth/callback` است.
 
 > برای شبکه‌های عمومی بزرگ، شمارنده کاربران باید در یک سرویس سمت‌سرور نگهداری شود. این نسخه عمداً بدون دیتابیس است و سقف ۱۰۰ نفر را برای محیط/حساب محلی اعمال می‌کند؛ Worker احراز هویت را بدون دیتابیس انجام می‌دهد.
