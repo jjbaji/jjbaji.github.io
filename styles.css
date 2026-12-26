@@ -5,3 +5,7 @@
 .check-row{display:flex!important;align-items:center;gap:8px;color:#c9d7de!important}.check-row input{width:16px!important;margin:0!important;accent-color:var(--mint)}.branding-preview{min-height:58px;margin-top:13px;padding:9px;background:#081522;border:1px dashed var(--line);border-radius:8px;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:10px}.branding-preview img{max-width:90px;max-height:42px;object-fit:contain}.neobanner-slot{position:relative;min-height:100px;background:#0d1b2b;border:1px dashed rgba(81,224,176,.35);border-radius:8px;overflow:hidden;text-align:center}.neobanner-placeholder{padding:32px 10px 42px;color:#7e98a8;font-size:12px}.neobanner-placeholder small{display:block;margin-top:6px;color:#5e7483;font-size:10px}.neobanner-mark{position:absolute;right:8px;bottom:5px;display:flex;align-items:center;gap:4px;color:#77909d;font-size:9px;direction:rtl}.neobanner-mark img{max-width:42px;max-height:20px;object-fit:contain;border-radius:2px}
 @media(max-width:700px){.github-login{font-size:0;padding:8px;width:36px}.github-login:first-letter{font-size:16px}}
 .nav-item{text-decoration:none}
+:root{--bg:#030507;--panel:#090d12;--panel2:#0e141b;--line:rgba(174,198,214,.13)}
+html,body{background:#030507;font-family:Vazirmatn,Vazir,Tahoma,sans-serif}
+.app-shell{background:radial-gradient(circle at 80% -15%,#101b27 0,transparent 36%),var(--bg)}
+.sidebar{background:rgba(2,4,7,.96)}
