@@ -1,4 +1,4 @@
-const ACCOUNT_ORIGIN='https://jjbaji.github.io';
+const ACCOUNT_ORIGIN='https://neobanner.pages.dev';
 const CORS={'access-control-allow-origin':ACCOUNT_ORIGIN,'access-control-allow-credentials':'true','access-control-allow-headers':'content-type','access-control-allow-methods':'GET,POST,OPTIONS'};const ADMINS=['jjbaji'];const isAdmin=u=>Boolean(u&&ADMINS.includes(u.login));
 const ok=(data,status=200,headers={})=>new Response(JSON.stringify(data),{status,headers:{'content-type':'application/json',...headers}});
 const text=(data,status=200,headers={})=>new Response(data,{status,headers});
