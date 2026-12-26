@@ -1,7 +1,7 @@
 // Neobanner GitHub OAuth gateway — no database required.
 // Set GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET and SESSION_SECRET as Worker secrets.
 const json=(body,status=200,headers={})=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json',...headers}});
-const cors={'access-control-allow-origin':'*','access-control-allow-headers':'content-type','access-control-allow-methods':'GET,OPTIONS'};
+const cors={'access-control-allow-origin':'https://jjbaji.github.io','access-control-allow-credentials':'true','access-control-allow-headers':'content-type','access-control-allow-methods':'GET,OPTIONS'};
 async function sign(value,secret){const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(secret),{name:'HMAC',hash:'SHA-256'},false,['sign']);const sig=await crypto.subtle.sign('HMAC',key,new TextEncoder().encode(value));return btoa(String.fromCharCode(...new Uint8Array(sig))).replaceAll('+','-').replaceAll('/','_').replaceAll('=','')}
 async function session(payload,secret){const raw=btoa(JSON.stringify(payload)).replaceAll('+','-').replaceAll('/','_').replaceAll('=','');return raw+'.'+await sign(raw,secret)}
 async function verify(token,secret){try{const [raw,sig]=token.split('.');if(await sign(raw,secret)!==sig)return null;const p=JSON.parse(atob(raw.replaceAll('-','+').replaceAll('_','/')));return p.exp>Date.now()/1000?p:null}catch{return null}}
