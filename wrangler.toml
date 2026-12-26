@@ -1,0 +1,7 @@
+name = "neobanner-auth"
+main = "cloudflare/worker.js"
+compatibility_date = "2026-12-26"
+
+[vars]
+APP_URL = "https://jjbaji.github.io"
+OAUTH_CALLBACK_URL = "https://auth.jjbaji.workers.dev/auth/callback"
