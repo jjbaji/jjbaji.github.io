@@ -9,3 +9,14 @@ OAUTH_CALLBACK_URL = "https://api.btmiti.ir/auth/callback"
 [[kv_namespaces]]
 binding = "APP_DATA"
 id = "c05d2a3d05584eae9a3403c757fc6cd9"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+redact_query_string = true
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
