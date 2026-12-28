@@ -33,7 +33,7 @@ wrangler deploy
 ```
 
 4. مقدارهای `GITHUB_CLIENT_ID`، `GITHUB_CLIENT_SECRET` و `SESSION_SECRET` را در Secretهای Worker با همین نام ثبت کنید.
-5. Worker آماده پروژه روی `https://neobanner-auth.shsdolby.workers.dev` قرار گرفته و callback آن `/auth/callback` است.
+5. Worker آماده پروژه روی `https://api.btmiti.ir` قرار گرفته و callback آن `/auth/callback` است.
 
 > برای شبکه‌های عمومی بزرگ، شمارنده کاربران باید در یک سرویس سمت‌سرور نگهداری شود. این نسخه عمداً بدون دیتابیس است و سقف ۱۰۰ نفر را برای محیط/حساب محلی اعمال می‌کند؛ Worker احراز هویت را بدون دیتابیس انجام می‌دهد.
 
@@ -42,7 +42,7 @@ wrangler deploy
 پس از ورود با GitHub، از بخش «جایگاه‌های بنر» یک سایت ثبت کنید. فقط سایت‌هایی با حداقل ۱۰۰ بازدید روزانه پذیرفته می‌شوند. بعد از ثبت سایت، کد Widget همان سایت را کپی کنید و قبل از `</body>` سایت مقصد قرار دهید:
 
 ```html
-<script src="https://neobanner-auth.shsdolby.workers.dev/widget.js" data-site-id="SITE_ID" data-position="bottom-right"></script>
+<script src="https://api.btmiti.ir/widget.js" data-site-id="SITE_ID" data-position="bottom-right"></script>
 ```
 
 پارامتر `data-position` می‌تواند `bottom-right`، `bottom-left`، `top-right` یا `top-left` باشد. Widget به‌صورت شناور روی سایت نمایش داده می‌شود، لینک کلیک را ثبت می‌کند و نشان «تبلیغ با نئوبنر» را زیر بنر قرار می‌دهد.
