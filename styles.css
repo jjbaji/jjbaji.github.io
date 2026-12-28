@@ -31,3 +31,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 #themeToggle,.faq-theme-toggle{width:auto;min-width:112px;padding:7px 10px;font-size:11px;white-space:nowrap}
 @media(max-width:700px){#themeToggle{font-size:0;min-width:36px;padding:8px}#themeToggle:first-letter{font-size:16px}.faq-theme-toggle{min-width:36px;font-size:0}.faq-theme-toggle:first-letter{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.primary:hover{transform:none}}
+
+/* Keep account and network management private until /auth/me confirms a session. */
+body.auth-locked .sidebar{display:none}
+body.auth-locked .main{width:100%}
+body.auth-locked .seo-intro,body.auth-locked .view,body.auth-locked .sidebar-footer,body.auth-locked .live-pill,body.auth-locked #exportBtn,body.auth-locked #menuBtn{display:none!important}
+body.auth-locked .topbar{justify-content:space-between}
+body.auth-locked #pageEyebrow{display:none}
+body.auth-locked #pageTitle{font-size:20px}
+.auth-gate{max-width:620px;margin:clamp(38px,10vh,110px) auto;padding:clamp(25px,5vw,50px);text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.auth-gate[hidden]{display:none!important}
+.auth-gate h2{font-size:25px;margin:18px 0 8px}
+.auth-gate p{color:var(--muted);line-height:2;margin:0 auto 24px;max-width:450px}
