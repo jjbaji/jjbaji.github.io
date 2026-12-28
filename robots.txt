@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /cloudflare/
-Sitemap: https://neobanner.pages.dev/sitemap.xml
+Sitemap: https://btmiti.ir/sitemap.xml

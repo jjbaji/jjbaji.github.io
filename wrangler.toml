@@ -3,7 +3,7 @@ main = "cloudflare/worker.js"
 compatibility_date = "2026-12-26"
 
 [vars]
-APP_URL = "https://neobanner.pages.dev"
+APP_URL = "https://btmiti.ir"
 OAUTH_CALLBACK_URL = "https://neobanner-auth.shsdolby.workers.dev/auth/callback"
 
 [[kv_namespaces]]
