@@ -64,3 +64,9 @@ body.auth-ready .seo-intro,body.auth-ready .public-home{display:none!important}
 
 body.auth-locked .auth-gate{margin:0 auto 26px;max-width:100%;padding:20px 24px}
 @media(max-width:700px){.auth-identity{max-width:98px;padding:3px 5px}.auth-identity img{width:28px;height:28px}.auth-identity-text{display:grid;max-width:56px}.auth-identity-text b{display:none}.auth-identity-text small{font-size:8px;max-width:56px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+
+/* Copy control for each banner placement's installation snippet. */
+.placement-code{margin:0 0 10px;max-height:150px;overflow:auto;white-space:pre-wrap;word-break:break-word;line-height:1.7}
+.placement-code code{font:inherit;color:inherit}
+.placement-copy{padding:8px 13px;margin:0 0 15px;font-size:11px}
+.placement-copy:active{transform:translateY(1px)}
