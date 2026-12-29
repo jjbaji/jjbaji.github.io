@@ -10,6 +10,12 @@ OAUTH_CALLBACK_URL = "https://api.btmiti.ir/auth/callback"
 binding = "APP_DATA"
 id = "c05d2a3d05584eae9a3403c757fc6cd9"
 
+[[d1_databases]]
+binding = "POINTS_DB"
+database_name = "neobanner-points"
+database_id = "a069085c-ccc5-47d2-a654-bf20f18b187c"
+migrations_dir = "migrations"
+
 [observability]
 enabled = true
 head_sampling_rate = 1
