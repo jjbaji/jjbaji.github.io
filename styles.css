@@ -75,3 +75,11 @@ body.auth-locked .auth-gate{margin:0 auto 26px;max-width:100%;padding:20px 24px}
 
 /* Banner image preview in campaign create/edit dialog. */
 .campaign-image-preview{width:100%;min-height:120px;max-height:260px;margin:10px 0 14px;padding:12px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--control,#091725);border:1px dashed var(--line);border-radius:9px;color:var(--muted);text-align:center;font-size:11px;line-height:1.8}.campaign-image-preview img{display:block;max-width:100%;max-height:230px;object-fit:contain;border-radius:5px}.campaign-image-preview img[hidden],.campaign-image-preview span[hidden]{display:none!important}
+
+
+/* اندازهٔ روشن کد جایگاه و صف بررسی مدیریتی کمپین‌ها */
+.placement-size{font-size:12px;color:var(--muted);margin:8px 0}.placement-size b{color:var(--mint);font-weight:700}.placement-copy{max-width:100%;white-space:normal}
+.admin-campaign-review{margin-top:18px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel-soft,rgba(255,255,255,.02))}.admin-campaign-review>.panel-head{margin-bottom:12px}.admin-campaign-review>.panel-head p{margin:4px 0 0}.review-campaign-list{display:grid;gap:10px}.review-campaign{display:grid;grid-template-columns:minmax(90px,132px) minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px;border:1px solid var(--line);border-radius:10px}.review-thumb{min-height:64px;max-height:92px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:7px;background:var(--control);color:var(--muted);font-size:10px;text-align:center}.review-thumb img{display:block;max-width:100%;max-height:86px;object-fit:contain}.review-info{display:grid;gap:4px;min-width:0}.review-info b{overflow-wrap:anywhere}.review-info small{color:var(--muted);font-size:10px}.review-actions{display:flex;gap:7px}.review-actions button{margin:0;padding:8px 12px;font-size:11px}
+@media(max-width:640px){.review-campaign{grid-template-columns:84px minmax(0,1fr);gap:9px}.review-thumb{min-height:58px}.review-actions{grid-column:1/-1;justify-content:flex-end}.review-actions button{flex:1}}
+
+.status.pending{color:var(--orange);background:rgba(255,190,116,.1)}.status.rejected{color:var(--red);background:rgba(255,103,120,.1)}
